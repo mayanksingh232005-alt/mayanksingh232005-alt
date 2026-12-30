@@ -14,7 +14,7 @@ I enjoy building intelligent applications, solving challenging problems, and exp
 - Interested in AI/ML, Agentic AI, Data Science and Backend Development.
 - 3rd Rank – Oblivion 2026 Competitive Programming Hackathon.
 - Smart India Hackathon 2026 – Internal Round Qualifier.
-- Solved 250+ DSA problems.
+- Solved 350+ DSA problems.
 - Focused on building practical, real-world technology solutions.
 
 ## Technical Skills
@@ -57,7 +57,7 @@ Exploratory data analysis and feature engineering on Google Play Store applicati
 
 - 3rd Rank – Oblivion 2026 Competitive Programming Hackathon.
 - Smart India Hackathon 2026 – Internal Round Qualifier.
-- 250+ DSA problems solved.
+- 350+ DSA problems solved.
 
 ## Currently Exploring
 
