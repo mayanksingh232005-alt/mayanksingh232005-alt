@@ -1,75 +1,78 @@
-# Mayank Singh
+# Hi, I'm Mayank Singh
 
-### AI/ML Developer | Data Science Enthusiast | Software Developer
+### AI/ML Developer | Data Science Enthusiast | Problem Solver
 
-B.Tech Computer Science & Data Analytics @ NSUT, Delhi
+B.Tech Computer Science & Data Analytics student at **Netaji Subhas University of Technology (NSUT), Delhi**.
 
-Passionate about building intelligent applications, solving complex problems, and exploring Artificial Intelligence, Machine Learning, and Software Engineering.
+I enjoy building intelligent applications, solving challenging problems, and exploring the intersection of Artificial Intelligence, Machine Learning, and Software Engineering.
+
+---
 
 ## About Me
 
-- 368+ coding questions solved on Codolio.
-- Exploring Agentic AI, LLMs and Machine Learning.
+- Pursuing B.Tech in Computer Science & Data Analytics at NSUT.
+- Interested in AI/ML, Agentic AI, Data Science and Backend Development.
 - 3rd Rank – Oblivion 2026 Competitive Programming Hackathon.
-- SIH 2026 Internal Round Qualifier.
-- Building practical AI-powered solutions.
+- Smart India Hackathon 2026 – Internal Round Qualifier.
+- Solved 250+ DSA problems.
+- Focused on building practical, real-world technology solutions.
 
 ## Technical Skills
 
-**Programming Languages:** C++, Python, SQL
+**Programming:** C++, Python, SQL
 
-**AI/ML & Data Science:** Pandas, NumPy, Scikit-learn, Feature Engineering, EDA
+**AI & Machine Learning:** Scikit-learn, Pandas, NumPy, Feature Engineering, EDA, Isolation Forest
 
 **Backend Development:** FastAPI, REST APIs
 
-**Tools:** Git, GitHub, Google Colab, VS Code
+**Tools & Platforms:** Git, GitHub, Google Colab, VS Code, Streamlit
+
+**Core Concepts:** Data Structures & Algorithms, OOP, DBMS, Machine Learning
 
 ## Featured Projects
 
-**1. AgentFlow AI**
+### 1. AgentFlow AI
+LLM-powered workflow planning and web research assistant using FastAPI, Groq, DDGS and SQLite.
 
-LLM-powered workflow planning and web research assistant built using FastAPI, Groq, DDGS and SQLite.
+[Repository](https://github.com/mayanksingh232005-alt/AgentFlow-AI) | [Live Demo](https://prompt-wars-x-agent-x-2-0-nu.vercel.app)
 
-[View Repository](https://github.com/mayanksingh232005-alt/AgentFlow-AI)
+### 2. ContextWar AI
+Evidence-based AI decision system for contextual conflict analysis, document processing and automated reasoning.
 
-**2. ContextWar AI**
+[Repository](https://github.com/mayanksingh232005-alt/ContextWar-AI) | [Live Demo](https://context-war-ai.vercel.app)
 
-Evidence-based AI decision agent for contextual conflict analysis and automated reasoning.
+### 3. MPLAD AI Risk Analyzer
+Machine learning-based anomaly detection system using Isolation Forest to identify statistically unusual MPLAD fund allocation patterns.
 
-[View Repository](https://github.com/mayanksingh232005-alt/ContextWar-AI)
+[Repository](https://github.com/mayanksingh232005-alt/MPLAD-AI-Risk-Analyzer) | [Live Demo](https://mplad-ai-risk-analyzer-f4aib8gt9nsaam9wmuh5jg.streamlit.app)
 
-**3. MPLAD AI Risk Analyzer**
+### 4. Google Play Store Data Analysis
+Exploratory data analysis and feature engineering on Google Play Store application data.
 
-Machine learning-based anomaly detection system for analyzing MPLAD fund allocation patterns.
+[Repository](https://github.com/mayanksingh232005-alt/Google-Play-Store-Apps-Feature-Engineering-Data-Analysis)
 
-[View Repository](https://github.com/mayanksingh232005-alt/MPLAD-AI-Risk-Analyzer)
-
-**4. Google Play Store Data Analysis**
-
-Exploratory data analysis, feature engineering and data visualization using the Google Play Store dataset.
-
-[View Repository](https://github.com/mayanksingh232005-alt/Google-Play-Store-Apps-Feature-Engineering-Data-Analysis)
+---
 
 ## Achievements
 
 - 3rd Rank – Oblivion 2026 Competitive Programming Hackathon.
 - Smart India Hackathon 2026 – Internal Round Qualifier.
-- 368+ coding questions solved on Codolio.
+- 250+ DSA problems solved.
 
-## Current Focus
+## Currently Exploring
 
-- Advanced Data Structures and Algorithms.
-- Agentic AI and LLM Applications.
-- Machine Learning and Data Science.
-- Building scalable and intelligent applications.
+- Agentic AI and LLM Applications
+- Advanced Machine Learning
+- Data Structures and Algorithms
+- Scalable Backend Systems
 
 ## Connect With Me
 
-- **GitHub:** [Mayank Singh](https://github.com/mayanksingh232005-alt)
-- **LinkedIn:** [LinkedIn Profile](YOUR_LINKEDIN_URL)
-- **LeetCode:** [Mayanksingh_23](https://leetcode.com/u/Mayanksingh_23/)
+- **LinkedIn:** [Mayank Singh](https://www.linkedin.com/in/mayank-singh-nsut/)
+- **LeetCode:** [MayankSingh_23](https://leetcode.com/u/MayankSingh_23/)
 - **Codolio:** [Mayank](https://codolio.com/profile/maysnl234)
+- **GitHub:** [mayanksingh232005-alt](https://github.com/mayanksingh232005-alt)
 
 ---
 
-*Always learning, building, and solving problems.*
+*Building, learning, and solving one problem at a time.*
