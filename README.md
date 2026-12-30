@@ -1,8 +1,10 @@
-# Hi, I'm Mayank Singh
+# Hi, I'm Mayank Singh 
 
 ### AI/ML Developer | Data Science Enthusiast | Problem Solver
 
 B.Tech Computer Science & Data Analytics student at **Netaji Subhas University of Technology (NSUT), Delhi**.
+
+ **[View My Portfolio](https://mayank-portfolio-mu-pink.vercel.app/)**
 
 I enjoy building intelligent applications, solving challenging problems, and exploring the intersection of Artificial Intelligence, Machine Learning, and Software Engineering.
 
@@ -68,6 +70,7 @@ Exploratory data analysis and feature engineering on Google Play Store applicati
 
 ## Connect With Me
 
+- **Portfolio:** [mayank-portfolio](https://mayank-portfolio-mu-pink.vercel.app/)
 - **LinkedIn:** [Mayank Singh](https://www.linkedin.com/in/mayank-singh-nsut/)
 - **LeetCode:** [MayankSingh_23](https://leetcode.com/u/MayankSingh_23/)
 - **Codolio:** [Mayank](https://codolio.com/profile/maysnl234)
