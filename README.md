@@ -2,7 +2,7 @@
 
 ### AI/ML Developer | Data Science Enthusiast | Software Developer
 
-🎓 B.Tech Computer Science & Data Analytics @ NSUT, Delhi
+ B.Tech Computer Science & Data Analytics @ NSUT, Delhi
 
 I enjoy building intelligent applications, solving complex problems, and exploring the intersection of AI, Machine Learning and Software Engineering.
 
