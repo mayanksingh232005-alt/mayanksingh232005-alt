@@ -1,45 +1,75 @@
-# Hey, I'm Mayank Singh 
+# Mayank Singh
 
 ### AI/ML Developer | Data Science Enthusiast | Software Developer
 
- B.Tech Computer Science & Data Analytics @ NSUT, Delhi
+B.Tech Computer Science & Data Analytics @ NSUT, Delhi
 
-I enjoy building intelligent applications, solving complex problems, and exploring the intersection of AI, Machine Learning and Software Engineering.
+Passionate about building intelligent applications, solving complex problems, and exploring Artificial Intelligence, Machine Learning, and Software Engineering.
 
-##  About Me
+## About Me
 
--  350+ DSA problems solved.
--  Interested in Agentic AI, LLMs and Machine Learning.
--  3rd Rank – Oblivion 2026 Competitive Programming Hackathon.
--  SIH 2026 Internal Round Qualifier.
--  Continuously learning and building real-world solutions.
+- 368+ coding questions solved on Codolio.
+- Exploring Agentic AI, LLMs and Machine Learning.
+- 3rd Rank – Oblivion 2026 Competitive Programming Hackathon.
+- SIH 2026 Internal Round Qualifier.
+- Building practical AI-powered solutions.
 
-##  Tech Stack
+## Technical Skills
 
-**Languages:** C++, Python
+**Programming Languages:** C++, Python, SQL
 
-**AI/ML & Data Science:** Pandas, NumPy, Scikit-learn
+**AI/ML & Data Science:** Pandas, NumPy, Scikit-learn, Feature Engineering, EDA
 
-**Backend:** FastAPI
+**Backend Development:** FastAPI, REST APIs
 
-**Tools:** Git, GitHub, Google Colab
+**Tools:** Git, GitHub, Google Colab, VS Code
 
-##  Featured Projects
+## Featured Projects
 
-| Project | Description |
-|---|---|
-| ContextWar-AI | Evidence-based AI Decision Agent |
-| AgentFlow-AI | LLM-powered Workflow Automation |
-| MPLAD-AI-Risk-Analyzer | ML-based Anomaly Detection |
-| Google Play Store Analysis | EDA & Feature Engineering |
+**1. AgentFlow AI**
 
-##  Current Focus
+LLM-powered workflow planning and web research assistant built using FastAPI, Groq, DDGS and SQLite.
 
-- Advanced Data Structures & Algorithms
-- Agentic AI and LLM Applications
-- Machine Learning & Data Science
-- Building impactful AI-powered products
+[View Repository](https://github.com/mayanksingh232005-alt/AgentFlow-AI)
 
-##  Let's Connect
+**2. ContextWar AI**
 
-Open to learning, collaborating and exploring internship opportunities.
+Evidence-based AI decision agent for contextual conflict analysis and automated reasoning.
+
+[View Repository](https://github.com/mayanksingh232005-alt/ContextWar-AI)
+
+**3. MPLAD AI Risk Analyzer**
+
+Machine learning-based anomaly detection system for analyzing MPLAD fund allocation patterns.
+
+[View Repository](https://github.com/mayanksingh232005-alt/MPLAD-AI-Risk-Analyzer)
+
+**4. Google Play Store Data Analysis**
+
+Exploratory data analysis, feature engineering and data visualization using the Google Play Store dataset.
+
+[View Repository](https://github.com/mayanksingh232005-alt/Google-Play-Store-Apps-Feature-Engineering-Data-Analysis)
+
+## Achievements
+
+- 3rd Rank – Oblivion 2026 Competitive Programming Hackathon.
+- Smart India Hackathon 2026 – Internal Round Qualifier.
+- 368+ coding questions solved on Codolio.
+
+## Current Focus
+
+- Advanced Data Structures and Algorithms.
+- Agentic AI and LLM Applications.
+- Machine Learning and Data Science.
+- Building scalable and intelligent applications.
+
+## Connect With Me
+
+- **GitHub:** [Mayank Singh](https://github.com/mayanksingh232005-alt)
+- **LinkedIn:** [LinkedIn Profile](YOUR_LINKEDIN_URL)
+- **LeetCode:** [Mayanksingh_23](https://leetcode.com/u/Mayanksingh_23/)
+- **Codolio:** [Mayank](https://codolio.com/profile/maysnl234)
+
+---
+
+*Always learning, building, and solving problems.*
